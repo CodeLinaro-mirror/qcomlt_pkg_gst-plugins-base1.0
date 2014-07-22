@@ -1,3 +1,10 @@
+gst-plugins-base1.0 (1.4.0-1~trust1) trusty; urgency=medium
+
+  * Upload to trusty
+  * Disable tests
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Mon, 21 Jul 2014 18:16:26 +0000
+
 gst-plugins-base1.0 (1.4.0-1) unstable; urgency=medium
 
   * New upstream stable release.
